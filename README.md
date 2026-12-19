@@ -10,6 +10,11 @@ Portfolio in German and English: [fackelmeyer.com](https://fackelmeyer.com/en/)
 - **[Ordering for hospitals: web shop + operating-room scanning app](https://fackelmeyer.com/en/projects/hospital-procurement/)**  
   In a two-person team I owned frontend, mobile, database and Azure infrastructure,
   and proposed removing a backend layer that had turned into a proxy. The case study explains why.
+- **[Halvo](https://github.com/halvo-dev/halvo)**: self-hosted game server panel and node daemon
+  (Go, React) with one-command install, per-server containers, signed updates and encrypted backups.
+  Pre-1.0.
+- **[Drift](https://github.com/fackelmeyer/Drift)**: native macOS client for S3-compatible storage,
+  built with Swift 6 and SwiftUI, with a queued transfer engine, versioning and folder sync.
 - **[Prism #223](https://github.com/prism/prism/pull/223)**: WorldEdit/FAWE change logging
   with rollback support for an open-source Minecraft logging plugin, merged after maintainer review.
 - **[illuminate](https://github.com/fackelmeyer/illuminate)**: macOS menu-bar app that uses
